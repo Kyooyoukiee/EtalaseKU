@@ -1,0 +1,11 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="og" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FB923C"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+<linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22C55E"/><stop offset="1" stop-color="#15803D"/></linearGradient>
+<linearGradient id="bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CC8E5A"/><stop offset="1" stop-color="#A5663A"/></linearGradient>
+</defs><ellipse cx="100" cy="174" rx="60" ry="7" fill="#000" opacity=".08"/>
+  <path d="M68 82V64a32 32 0 0 1 64 0v18" stroke="#7A4526" stroke-width="9" stroke-linecap="round"/>
+  <path d="M50 80h100l-10 72q-2 14-16 14H76q-14 0-16-14L50 80Z" fill="url(#bag)"/>
+  <rect x="58" y="96" width="84" height="46" rx="5" fill="#E9B97F" opacity=".55"/>
+  <path d="M70 98V140M80 98V140M90 98V140M100 98V140M110 98V140M120 98V140M130 98V140M60 98H140M60 109H140M60 120H140M60 131H140" stroke="#A5663A" stroke-width="2.2" opacity=".75"/>
+  <rect x="88" y="108" width="24" height="15" rx="4" fill="#FFF4EB"/>
+</svg>

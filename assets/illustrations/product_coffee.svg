@@ -1,0 +1,14 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="og" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FB923C"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+<linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22C55E"/><stop offset="1" stop-color="#15803D"/></linearGradient>
+<linearGradient id="bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CC8E5A"/><stop offset="1" stop-color="#A5663A"/></linearGradient>
+</defs><ellipse cx="100" cy="174" rx="60" ry="7" fill="#000" opacity=".08"/>
+  <path d="M106 54l8-34" stroke="#16A34A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M60 72h80l-9 90q-1 8-9 8H78q-8 0-9-8L60 72Z" fill="#CDA06F"/>
+  <path d="M60 72h80l-2 20H62l-2-20Z" fill="#B98A5A" opacity=".5"/>
+  <rect x="52" y="58" width="96" height="16" rx="8" fill="#fff"/>
+  <rect x="52" y="58" width="96" height="16" rx="8" stroke="#EDE3D6" stroke-width="1.5"/>
+  <rect x="73" y="100" width="54" height="36" rx="9" fill="#FFF4EB"/>
+  <rect x="82" y="110" width="36" height="5" rx="2.5" fill="#16A34A"/>
+  <rect x="88" y="121" width="24" height="5" rx="2.5" fill="#16A34A" opacity=".5"/>
+</svg>
